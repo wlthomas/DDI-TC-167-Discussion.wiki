@@ -8,7 +8,7 @@ The goal is to have consistent rules for the use or non-use of assigning default
 ## BACKGROUND:
 Early in DDI Lifecycle development there were a number of requests for providing default values to save repetitive entry by individuals creating XML instances. At that time the majority were hand crafted but this no longer seems to be the case. In addition, both Codebook and Lifecycle were highly nested so that it was clear what set of items the default value applied to. As we move to greater serialization and reuse of content, this may no longer be the case. This is particular true in cases where metadata content is managed in a data base and the XML instance is generated from the data base content. In addition, there were later complaints that use of defaults (particularly inconsistent use of defaults) caused problems for implementation. 
 
-**To create or comment on issues go to the Issues page for this repository**
+**To create or comment on issues go to the [Issues page](https://github.com/wlthomas/DDI-TC-167-Discussion/issues) for this repository**
 
 ## SPECIFIC ISSUES:
 What are the advantages/disadvantages for content entry and for implementer.
